@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quiz Web App">
+    <meta name="author" content="Peter Amos">
+    <title>Quizzy</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <div class="container">
+    <header>
+        <div class="svg"></div>
+            <div><h1>Quizzy</h1></div>
+        <div class="headerp">
+            <p id="scorePoint">
+                Score: 
+            </p>
+            <p id="streakCount">
+                Streak: 
+            </p>
+        </div>
+    </header>
+            <div id="questionRow"></div>
+            <div id="answerRow"></div>
+    <footer>
+        <button type="button" id="backButton">Back</button>
+        <button type="button" id="nextButton">Next Question</button>
+        <button id="overButton" type="button">Start Again</button>
+    </footer>
+    </div>
+    <script src="quiz.js"></script>
+</body>
+</html>
